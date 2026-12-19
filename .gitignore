@@ -1,0 +1,26 @@
+.wrangler/
+.dev.vars
+node_modules/
+*.log
+# اسکریپت‌های دیپلوی شخصی؛ جزو ریپوی عمومی نیستند
+scripts/
+# secretها و کلیدها هرگز وارد گیت نمی‌شوند
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.dev.vars.*
+!.dev.vars.example
+*secrets*.env
+prod.env
+secrets.json
+*.p12
+*.pfx
+.npmrc
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+# اسکرین‌شات‌های محلی تست؛ جزو ریپوی عمومی نیستند
+screenshots/
